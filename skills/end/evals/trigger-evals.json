@@ -1,0 +1,82 @@
+[
+  {
+    "query": "The feature branch is merged into main and tests passed. Run $end to clean up the temporary worktree and branch.",
+    "should_trigger": true
+  },
+  {
+    "query": "We merged the PR and confirmed production is healthy. Please wrap up this task and remove the leftover linked worktree and scratch artifacts.",
+    "should_trigger": true
+  },
+  {
+    "query": "We decided to abandon the caching prototype. Clean up its unmerged branch, worktree, and temporary benchmark files.",
+    "should_trigger": true
+  },
+  {
+    "query": "主分支已经合并并且线上验证通过了，收尾吧，把刚才建的临时 worktree 和分支清理并复核一下。",
+    "should_trigger": true
+  },
+  {
+    "query": "这个实验方案明确放弃了，不需要合入，直接把这次尝试的临时工作树、分支和草稿产物清掉。",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit what temporary worktrees, branches, or scratch files are left over from this task, but keep it read-only and don't delete anything yet.",
+    "should_trigger": true
+  },
+  {
+    "query": "先别删，只盘点一下刚才那个任务还剩哪些临时分支、worktree 和测试产物可以清理。",
+    "should_trigger": true
+  },
+  {
+    "query": "Use /end to verify whether our deployment cleanup is complete and make sure no temporary worktrees remain registered.",
+    "should_trigger": true
+  },
+  {
+    "query": "PR #142 was squash-merged into main. Check if the worktree for that branch is safe to remove and clean up eligible task artifacts.",
+    "should_trigger": true
+  },
+  {
+    "query": "刚才上线前建的备份和临时截图还留着，现在已经确认发布正常，帮我做一下任务收尾。",
+    "should_trigger": true
+  },
+  {
+    "query": "Let's pause here for today and continue tomorrow.",
+    "should_trigger": false
+  },
+  {
+    "query": "先暂停，今天先到这里，明天再接着改。",
+    "should_trigger": false
+  },
+  {
+    "query": "Are we done yet? What's the current status of the migration?",
+    "should_trigger": false
+  },
+  {
+    "query": "做完了吗？现在还有哪些接口没测完？",
+    "should_trigger": false
+  },
+  {
+    "query": "Thanks, looks good to me!",
+    "should_trigger": false
+  },
+  {
+    "query": "好的，谢谢。",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a handoff note summarizing what we ran and what the next agent should pick up.",
+    "should_trigger": false
+  },
+  {
+    "query": "Record this login bug in ISSUES.md with acceptance criteria so we can fix it later.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review the diff in PR #142 for potential race conditions and missing edge-case tests.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how `git worktree list` and `git-common-dir` relate to each other.",
+    "should_trigger": false
+  }
+]
