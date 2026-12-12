@@ -1,0 +1,15 @@
+[
+  { "query": "Run $tidy on this repository. Docs are stale, there is dead code everywhere and dozens of old branches.", "should_trigger": true },
+  { "query": "This repo has drifted for a year. Slim it down and add checks so docs and code don't rot again.", "should_trigger": true },
+  { "query": "Do a read-only repo health checkup and tell me what has drifted since the last cleanup.", "should_trigger": true },
+  { "query": "整理一下这个项目，文档和代码又乱了，顺便装上防止再乱的检查。", "should_trigger": true },
+  { "query": "给这个仓库做一次项目体检，只看不改。", "should_trigger": true },
+  { "query": "精简项目：删掉归档文档、没人用的依赖和数据库里的孤立函数。", "should_trigger": true },
+  { "query": "Fix the null pointer in the checkout handler.", "should_trigger": false },
+  { "query": "Simplify this function, it is too long.", "should_trigger": false },
+  { "query": "The PR is merged. Clean up the worktree and branch for this task.", "should_trigger": false },
+  { "query": "Is the production API healthy right now? Check the health endpoint.", "should_trigger": false },
+  { "query": "帮我精简一下这段代码。", "should_trigger": false },
+  { "query": "这个任务做完了，收尾吧，清理一下临时分支。", "should_trigger": false },
+  { "query": "Add a new export button to the settings page.", "should_trigger": false }
+]
